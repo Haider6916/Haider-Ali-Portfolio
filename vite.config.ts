@@ -1,7 +1,7 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
-const repoName = "haider-ali-portfolio";
+const repoName = "ClientPorfolio";
 
 export default defineConfig({
   plugins: [react()],
